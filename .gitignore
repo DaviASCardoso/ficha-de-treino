@@ -1,0 +1,15 @@
+# Chave de assinatura: nunca no repositório
+chave/
+*.jks
+*.keystore
+
+# Saídas do build (o APK vai nos Releases)
+*.apk
+unsigned.apk
+aligned.apk
+cls/
+out/
+android/build/
+android/dist/
+android.jar
+node_modules/
